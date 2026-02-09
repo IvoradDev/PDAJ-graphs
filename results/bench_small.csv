@@ -1,0 +1,16 @@
+algorithm,variant,threads,elapsed_ms
+bfs,sequential,1,0.003212
+wcc,sequential,1,0.0029340000000000004
+pagerank,sequential,1,0.005238
+bfs,parallel,1,0.007961999999999999
+wcc,parallel,1,0.005727
+pagerank,parallel,1,0.011035
+bfs,parallel,2,0.005797
+wcc,parallel,2,0.005797
+pagerank,parallel,2,0.016692
+bfs,parallel,4,0.005727
+wcc,parallel,4,0.006285
+pagerank,parallel,4,0.107836
+bfs,parallel,8,0.010197000000000001
+wcc,parallel,8,0.027866000000000002
+pagerank,parallel,8,0.135563

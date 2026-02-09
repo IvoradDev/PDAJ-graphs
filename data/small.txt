@@ -1,0 +1,24 @@
+# Small test graph (15 nodes, 20 edges)
+# Two components: {0..9} connected, {10..14} connected
+# Component 1: dense core
+0 1
+1 2
+2 3
+3 4
+4 5
+5 6
+6 7
+7 8
+8 9
+0 5
+1 6
+2 7
+3 8
+4 9
+0 9
+# Component 2: small chain with a branch
+10 11
+11 12
+12 13
+13 14
+10 13
